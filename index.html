@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chính sách quyền riêng tư — CGT Tools</title>
+<style>
+  :root{
+    --ink:#241442;
+    --ink-soft:#5B4B78;
+    --paper:#FBF9FE;
+    --card:#FFFFFF;
+    --line:#EDE7FB;
+    --accent-a:#8B5CF6;
+    --accent-b:#D946EF;
+    --ok:#16A34A;
+    --no:#DC2626;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.65;
+  }
+  .hero{
+    background:linear-gradient(135deg,var(--accent-a) 0%, var(--accent-b) 100%);
+    padding:56px 24px 72px;
+    color:#fff;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";
+    position:absolute; inset:0;
+    background:radial-gradient(circle at 85% 15%, rgba(255,255,255,.18), transparent 55%);
+  }
+  .hero-inner{max-width:760px;margin:0 auto;position:relative;}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:12.5px;font-weight:700;letter-spacing:.04em;
+    background:rgba(255,255,255,.16);
+    border:1px solid rgba(255,255,255,.35);
+    padding:6px 12px;border-radius:999px;
+    text-transform:uppercase;
+  }
+  h1{
+    font-size:clamp(28px,4vw,38px);
+    margin:18px 0 8px;
+    font-weight:800;
+    letter-spacing:-0.01em;
+  }
+  .hero p{margin:0;opacity:.92;font-size:15.5px;max-width:560px;}
+  .meta{
+    margin-top:22px;display:flex;gap:18px;flex-wrap:wrap;font-size:13px;opacity:.9;
+  }
+  .meta b{font-weight:700;}
+
+  .wrap{max-width:760px;margin:-40px auto 80px;padding:0 24px;position:relative;}
+  .card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:18px;
+    padding:8px 0;
+    box-shadow:0 20px 45px -25px rgba(36,20,66,.25);
+    overflow:hidden;
+  }
+  section{padding:30px 32px;border-bottom:1px solid var(--line);}
+  section:last-child{border-bottom:none;}
+  h2{
+    font-size:17px;font-weight:800;margin:0 0 6px;
+    display:flex;align-items:center;gap:10px;
+  }
+  .num{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:26px;height:26px;border-radius:8px;
+    background:linear-gradient(135deg,var(--accent-a),var(--accent-b));
+    color:#fff;font-size:12.5px;font-weight:800;flex:none;
+  }
+  h2 + p, h2 + ul, h2 + table{margin-top:14px;}
+  p{margin:10px 0;color:var(--ink-soft);font-size:14.5px;}
+  ul{margin:10px 0;padding-left:20px;color:var(--ink-soft);font-size:14.5px;}
+  li{margin:6px 0;}
+  li b{color:var(--ink);}
+  table{width:100%;border-collapse:collapse;font-size:13.8px;margin-top:12px;}
+  th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top;}
+  th{color:var(--ink);font-weight:700;background:#F7F3FE;}
+  td{color:var(--ink-soft);}
+  .pill{
+    display:inline-block;padding:2px 9px;border-radius:999px;font-size:11.5px;font-weight:700;
+  }
+  .pill.local{background:#EAF7EE;color:var(--ok);}
+  .pill.server{background:#FDEDEE;color:var(--no);}
+  .note{
+    background:#F7F3FE;border:1px solid var(--line);border-radius:12px;
+    padding:14px 16px;font-size:13.5px;color:var(--ink-soft);margin-top:14px;
+  }
+  .contact{
+    display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+    background:linear-gradient(135deg,#F7F3FE,#FDF2FB);
+    border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-top:14px;
+  }
+  .contact a{color:var(--accent-a);font-weight:700;text-decoration:none;}
+  .contact a:hover{text-decoration:underline;}
+  footer{
+    max-width:760px;margin:0 auto 60px;padding:0 24px;
+    text-align:center;color:var(--ink-soft);font-size:12.5px;
+  }
+  code{
+    background:#F7F3FE;padding:1px 6px;border-radius:6px;font-size:12.5px;color:var(--ink);
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-inner">
+    <span class="eyebrow">🔒 Chính sách quyền riêng tư</span>
+    <h1>CGT Tools — CSV Filler + YT Stream Key</h1>
+    <p>Tài liệu này giải thích tiện ích thu thập, sử dụng và lưu trữ dữ liệu gì khi bạn cài đặt và sử dụng CGT Tools trên trình duyệt Chrome.</p>
+    <div class="meta">
+      <span><b>Cập nhật lần cuối:</b> 04/08/2026</span>
+      <span><b>Áp dụng cho:</b> Tiện ích Chrome "CGT Tools - CSV Filler + YT Stream Key"</span>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="card">
+
+    <section>
+      <h2><span class="num">1</span>Mục đích duy nhất của tiện ích</h2>
+      <p>CGT Tools giúp người dùng điền tự động dữ liệu từ Google Sheets vào biểu mẫu trên <code>kyo.cgt.vn</code>, và lấy Stream Key từ nhiều tab YouTube Studio đang mở để tự động điền vào <code>kyo.cgt.vn/live</code>. Tiện ích không có mục đích nào khác ngoài việc hỗ trợ quy trình phát trực tiếp này.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">2</span>Dữ liệu tiện ích xử lý</h2>
+      <table>
+        <tr><th>Loại dữ liệu</th><th>Nơi lưu</th><th>Mục đích</th></tr>
+        <tr>
+          <td>Dữ liệu CSV bạn tải lên (nội dung sheet, tiêu đề, thời gian phát...)</td>
+          <td><span class="pill local">Chỉ trên máy</span></td>
+          <td>Điền vào biểu mẫu trên kyo.cgt.vn theo yêu cầu của bạn</td>
+        </tr>
+        <tr>
+          <td>Trạng thái các dòng đã sử dụng, chế độ điền, chế độ lặp</td>
+          <td><span class="pill local">Chỉ trên máy</span></td>
+          <td>Ghi nhớ tiến trình làm việc giữa các lần mở tiện ích</td>
+        </tr>
+        <tr>
+          <td>License key &amp; mã thiết bị (device ID ngẫu nhiên)</td>
+          <td><span class="pill server">Gửi tới máy chủ</span></td>
+          <td>Xác thực quyền sử dụng tiện ích (chống chia sẻ key trái phép)</td>
+        </tr>
+        <tr>
+          <td>Stream Key đọc được từ tab YouTube Studio đang mở</td>
+          <td><span class="pill local">Chỉ trên máy</span></td>
+          <td>Tự động điền vào kyo.cgt.vn/live hoặc sao chép vào clipboard khi bạn yêu cầu</td>
+        </tr>
+      </table>
+      <p>Tiện ích <b>không thu thập</b> tên, email, số điện thoại, dữ liệu thanh toán, vị trí, lịch sử duyệt web hay bất kỳ thông tin cá nhân nào ngoài những mục nêu trên.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">3</span>Lưu trữ dữ liệu</h2>
+      <p>Phần lớn dữ liệu (CSV, cấu hình, tiến trình sử dụng) được lưu bằng <code>chrome.storage.local</code> — nghĩa là dữ liệu chỉ tồn tại trên trình duyệt của bạn, không được đồng bộ lên máy chủ của nhà phát triển, và sẽ bị xoá nếu bạn gỡ tiện ích.</p>
+      <p>Chỉ có <b>license key</b> và <b>mã thiết bị</b> được gửi đến máy chủ xác thực (Supabase) mỗi khi cần kiểm tra hiệu lực key. Đây là dữ liệu tối thiểu cần thiết để xác nhận bạn đang dùng key hợp lệ trên đúng số thiết bị cho phép.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">4</span>Chia sẻ với bên thứ ba</h2>
+      <ul>
+        <li><b>Supabase</b> (máy chủ xác thực license) — nhận license key và mã thiết bị để kiểm tra hiệu lực. Không nhận nội dung CSV hay Stream Key của bạn.</li>
+        <li><b>Google Sheets API</b> — được gọi trực tiếp từ trình duyệt của bạn để tải nội dung sheet mà chính bạn đã cấu hình, dữ liệu không đi qua máy chủ của nhà phát triển.</li>
+      </ul>
+      <p>Tiện ích <b>không bán, không cho thuê, không dùng dữ liệu của bạn cho quảng cáo</b>, và không chia sẻ dữ liệu với bất kỳ bên nào ngoài các dịch vụ kỹ thuật nêu trên.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">5</span>Quyền truy cập trình duyệt được sử dụng</h2>
+      <ul>
+        <li><b>storage</b> — lưu cấu hình, dữ liệu CSV và license key cục bộ trên máy.</li>
+        <li><b>tabs</b> — tìm tab kyo.cgt.vn và các tab YouTube Studio đang mở để thao tác.</li>
+        <li><b>activeTab</b> — thao tác trên tab đang hoạt động khi bạn bấm nút trong tiện ích.</li>
+        <li><b>scripting</b> — điền dữ liệu vào biểu mẫu và đọc Stream Key hiển thị trên trang.</li>
+        <li><b>clipboardWrite</b> — sao chép nhanh Stream Key, tiêu đề hoặc thời gian phát vào clipboard.</li>
+        <li><b>Quyền truy cập host</b> (<code>*.cgt.vn</code>, <code>sheets.googleapis.com</code>, <code>docs.google.com</code>, <code>studio.youtube.com</code>) — giới hạn đúng các trang tiện ích cần thao tác để hoạt động.</li>
+      </ul>
+      <div class="note">Tiện ích không tải hay chạy mã (code) từ máy chủ từ xa. Các yêu cầu mạng chỉ dùng để lấy/gửi <b>dữ liệu</b> (CSV, kết quả xác thực key), không dùng để tải kịch bản thực thi.</div>
+    </section>
+
+    <section>
+      <h2><span class="num">6</span>Thời gian lưu trữ &amp; xoá dữ liệu</h2>
+      <p>Dữ liệu cục bộ được giữ trên trình duyệt cho đến khi bạn xoá thủ công trong tiện ích hoặc gỡ cài đặt tiện ích khỏi Chrome. Bạn có thể xoá license key đã lưu bất cứ lúc nào bằng chức năng "Đổi key" trong bảng điều khiển.</p>
+      <p>Để yêu cầu xoá thông tin license/thiết bị khỏi máy chủ xác thực, vui lòng liên hệ theo thông tin bên dưới.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">7</span>Thay đổi chính sách</h2>
+      <p>Chính sách này có thể được cập nhật khi tiện ích bổ sung tính năng mới. Phiên bản mới nhất luôn được đăng tại địa chỉ trang này, kèm ngày cập nhật ở đầu trang.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">8</span>Liên hệ</h2>
+      <p>Nếu bạn có câu hỏi về chính sách quyền riêng tư này hoặc muốn yêu cầu xoá dữ liệu, vui lòng liên hệ:</p>
+      <div class="contact">
+        <span>📧</span>
+        <a href="mailto:thangvuminh2611@gmail.com">thangvuminh2611@gmail.com</a>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+<footer>
+  © 2026 CGT Tools. Tài liệu này được cung cấp để tuân thủ yêu cầu công khai quyền riêng tư của Cửa hàng Chrome trực tuyến.
+</footer>
+
+</body>
+</html>
